@@ -19,7 +19,7 @@ def fft_convolution(x: torch.Tensor, h: torch.Tensor):
     seqlen = x.shape[-1]
 
     # from FFT (or simply FT) convolution theorem: 
-    # F{x(t) conv h(t)} = F{x(f) * h(f)} where the (*) operator is elementwise multiplication
+    # F{x(t) conv h(t)} = X(f) * H(f) where the (*) operator is elementwise multiplication
     # Result: linear in frequency domain!
 
     fft_size = seqlen * 2 # both ends of the frequency domain
